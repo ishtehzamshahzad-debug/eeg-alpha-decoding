@@ -1,0 +1,195 @@
+{
+  "dataset": "PhysioNet EEGMMIDB 1.0.0",
+  "requested_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "included_subjects": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19,
+    20
+  ],
+  "skipped_download_or_read": [],
+  "excluded_quality": [
+    {
+      "subject": 1,
+      "reason": "Insufficient valid windows in a baseline"
+    },
+    {
+      "subject": 3,
+      "reason": "Insufficient valid windows in a baseline"
+    },
+    {
+      "subject": 7,
+      "reason": "Insufficient valid windows in a baseline"
+    },
+    {
+      "subject": 10,
+      "reason": "Insufficient valid windows in a baseline"
+    },
+    {
+      "subject": 15,
+      "reason": "Insufficient valid windows in a baseline"
+    },
+    {
+      "subject": 17,
+      "reason": "Insufficient valid windows in a baseline"
+    }
+  ],
+  "windows_accepted": {
+    "0": 171,
+    "1": 163
+  },
+  "windows_rejected_in_included_subjects": {
+    "0": 11,
+    "1": 19
+  },
+  "channels": [
+    "O1",
+    "Oz",
+    "O2"
+  ],
+  "window_seconds": 4,
+  "trim_seconds": 4,
+  "class_order": [
+    "eyes_open",
+    "eyes_closed"
+  ],
+  "models": {
+    "multiband_logistic": {
+      "window_balanced_accuracy": 0.7701718508951314,
+      "window_auc": 0.8093854267570767,
+      "window_confusion": [
+        [
+          148,
+          23
+        ],
+        [
+          53,
+          110
+        ]
+      ],
+      "recording_balanced_accuracy": 0.7857142857142857,
+      "recording_auc": 0.8673469387755102,
+      "recording_confusion": [
+        [
+          12,
+          2
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "folds": [
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 77,
+          "balanced_accuracy": 0.819838056680162
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 72,
+          "balanced_accuracy": 0.8560371517027863
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 71,
+          "balanced_accuracy": 0.8209728867623605
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 62,
+          "balanced_accuracy": 0.7419354838709677
+        },
+        {
+          "n_test_subjects": 2,
+          "n_test_windows": 52,
+          "balanced_accuracy": 0.5576923076923077
+        }
+      ]
+    },
+    "alpha_only_logistic": {
+      "window_balanced_accuracy": 0.7619739532881282,
+      "window_auc": 0.8054389552613641,
+      "window_confusion": [
+        [
+          141,
+          30
+        ],
+        [
+          49,
+          114
+        ]
+      ],
+      "recording_balanced_accuracy": 0.7857142857142857,
+      "recording_auc": 0.8826530612244898,
+      "recording_confusion": [
+        [
+          12,
+          2
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "folds": [
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 77,
+          "balanced_accuracy": 0.8201754385964912
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 72,
+          "balanced_accuracy": 0.7724458204334366
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 71,
+          "balanced_accuracy": 0.8229665071770335
+        },
+        {
+          "n_test_subjects": 3,
+          "n_test_windows": 62,
+          "balanced_accuracy": 0.8064516129032258
+        },
+        {
+          "n_test_subjects": 2,
+          "n_test_windows": 52,
+          "balanced_accuracy": 0.5384615384615384
+        }
+      ]
+    }
+  }
+}
